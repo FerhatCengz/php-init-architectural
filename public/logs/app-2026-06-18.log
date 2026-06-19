@@ -1,0 +1,49 @@
+[09:24:37] [INFO] [REFRESH_SUCCESS] User: 11111111-1111-4111-8111-1111111111a1 
+[09:24:58] [INFO] [LOGOUT] Token revoked. 
+[09:25:07] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[09:47:35] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:05:08] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:22:54] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:40:25] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:45:40] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1455.740000000000009094947017729282379150390625,"memory_mb":4}
+[10:56:22] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:56:30] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/history?id=db5e7bc3-271b-42a8-bd93-b49bc75a76c0&source=platform&limit=8","status":200,"duration_ms":1139.48000000000001818989403545856475830078125,"memory_mb":4}
+[11:02:27] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/list?source=platform&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1130.859999999999899955582804977893829345703125,"memory_mb":4}
+[11:02:50] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1175.339999999999918145476840436458587646484375,"memory_mb":4}
+[11:04:43] [WARNING] [SLOW_CAMPAIGN_LIST_TIMING] {"total_ms":1491.680000000000063664629124104976654052734375,"bootstrap_ms":829.55999999999994543031789362430572509765625,"auth_ms":465.8899999999999863575794734060764312744140625,"db_ms":162.099999999999994315658113919198513031005859375,"query_ms":30.10000000000000142108547152020037174224853515625,"fetch_ms":3.8300000000000000710542735760100185871124267578125,"map_ms":0.190000000000000002220446049250313080847263336181640625,"row_count":25,"memory_mb":4}
+[11:04:43] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/campaigns\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1474.48000000000001818989403545856475830078125,"memory_mb":4}
+[11:13:48] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[11:13:55] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/masterdata\/sources","status":200,"duration_ms":6979.90999999999985448084771633148193359375,"memory_mb":96.409999999999996589394868351519107818603515625}
+[11:15:28] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/list?source=platform&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1211.65000000000009094947017729282379150390625,"memory_mb":4}
+[11:32:21] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[11:48:34] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[11:48:46] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/campaigns\/variable-audit","status":200,"duration_ms":1200.089999999999918145476840436458587646484375,"memory_mb":14}
+[12:03:38] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[12:09:07] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/masterdata\/sources","status":200,"duration_ms":6895.27000000000043655745685100555419921875,"memory_mb":96.409999999999996589394868351519107818603515625}
+[12:12:21] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-20&endDate=2026-06-18","status":200,"duration_ms":1002.549999999999954525264911353588104248046875,"memory_mb":4}
+[12:12:45] [INFO] [LOGIN_SUCCESS] (company): ferhat.cngz0@gmail.com 
+[12:20:16] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[12:50:17] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[13:14:09] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[13:14:21] [ERROR] [AWS_SES] GetSendQuota Hatası: Error executing "GetSendQuota" on "https://email.eu-central-1.amazonaws.com/"; AWS HTTP error:
+AccessDenied (client): User: arn:aws:iam::435455014843:user/talentcoders is not authorized to perform: ses:GetSendQuota because no identity-based policy allows the ses:GetSendQuota action 
+[13:14:21] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1110.94000000000005456968210637569427490234375,"memory_mb":20}
+[13:22:17] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1080.3699999999998908606357872486114501953125,"memory_mb":20}
+[13:35:38] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[13:35:39] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1358.73000000000001818989403545856475830078125,"memory_mb":20}
+[13:41:58] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1285.1300000000001091393642127513885498046875,"memory_mb":20}
+[13:52:09] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[14:05:47] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1176.549999999999954525264911353588104248046875,"memory_mb":20}
+[14:08:36] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[14:17:11] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1240.180000000000063664629124104976654052734375,"memory_mb":20}
+[14:26:14] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[14:40:01] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1303.23000000000001818989403545856475830078125,"memory_mb":20}
+[14:41:16] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[14:44:21] [INFO] [REFRESH_SUCCESS] User: 154ebb58-8d9f-4430-9107-4b90b2bb890d 
+[15:02:56] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:57:07] [INFO] [REFRESH_SUCCESS] User: 154ebb58-8d9f-4430-9107-4b90b2bb890d 
+[15:57:09] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:58:13] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/sender-accounts\/quotas","status":200,"duration_ms":1668.680000000000063664629124104976654052734375,"memory_mb":20}
+[16:12:15] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[16:28:10] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[20:35:34] [INFO] [REFRESH_SUCCESS] User: 154ebb58-8d9f-4430-9107-4b90b2bb890d 

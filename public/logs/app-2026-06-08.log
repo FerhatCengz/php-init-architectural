@@ -1,0 +1,130 @@
+[09:01:47] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[09:01:50] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1861.759999999999990905052982270717620849609375,"memory_mb":4}
+[09:18:23] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[09:35:55] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[09:37:12] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":3256.7899999999999636202119290828704833984375,"memory_mb":4}
+[09:38:58] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/companies\/list?q=&limit=10&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":2503.8800000000001091393642127513885498046875,"memory_mb":4}
+[09:39:22] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":22992.90999999999985448084771633148193359375,"memory_mb":4}
+[09:39:26] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-06-07&endDate=2026-06-07","status":200,"duration_ms":12514.350000000000363797880709171295166015625,"memory_mb":28}
+[09:39:27] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-06-08&endDate=2026-06-08","status":200,"duration_ms":19837.50999999999839928932487964630126953125,"memory_mb":2}
+[09:39:28] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":5860.8199999999997089616954326629638671875,"memory_mb":4}
+[09:47:35] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":2760.239999999999781721271574497222900390625,"memory_mb":4}
+[09:51:03] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[09:51:03] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/refresh","status":200,"duration_ms":1483.930000000000063664629124104976654052734375,"memory_mb":2}
+[09:51:11] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":8077.2899999999999636202119290828704833984375,"memory_mb":4}
+[09:53:00] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1953.569999999999936335370875895023345947265625,"memory_mb":4}
+[10:08:43] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:08:43] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/refresh","status":200,"duration_ms":1908.640000000000100044417195022106170654296875,"memory_mb":4}
+[10:08:45] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/me","status":200,"duration_ms":1770.23000000000001818989403545856475830078125,"memory_mb":2}
+[10:23:47] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:23:47] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/refresh","status":200,"duration_ms":2767.079999999999927240423858165740966796875,"memory_mb":2}
+[10:23:50] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/create","status":201,"duration_ms":2381.6300000000001091393642127513885498046875,"memory_mb":20}
+[10:24:44] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/create","status":201,"duration_ms":1955.2100000000000363797880709171295166015625,"memory_mb":20}
+[10:30:27] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":2060.76999999999998181010596454143524169921875,"memory_mb":2}
+[10:30:27] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":2115.19000000000005456968210637569427490234375,"memory_mb":2}
+[10:44:29] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[10:44:29] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/refresh","status":200,"duration_ms":1001.8500000000000227373675443232059478759765625,"memory_mb":2}
+[10:44:31] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":1047.7100000000000363797880709171295166015625,"memory_mb":2}
+[10:44:31] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":1048.8699999999998908606357872486114501953125,"memory_mb":2}
+[10:53:53] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":1350.1300000000001091393642127513885498046875,"memory_mb":2}
+[10:53:54] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":2370.92999999999983629095368087291717529296875,"memory_mb":2}
+[10:57:38] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":2008.359999999999899955582804977893829345703125,"memory_mb":4}
+[10:59:07] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/list?source=platform&limit=25&offset=25&sort=created_at&dir=DESC","status":200,"duration_ms":1574.3800000000001091393642127513885498046875,"memory_mb":4}
+[10:59:13] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/list?source=platform&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":2515.9600000000000363797880709171295166015625,"memory_mb":4}
+[11:01:29] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[11:02:09] [WARNING] [ADMIN_LOGIN_BLOCKED] E-posta doğrulanmamış: ferocan8622@gmail.com 
+[11:02:12] [WARNING] [ADMIN_LOGIN_BLOCKED] E-posta doğrulanmamış: ferocan8622@gmail.com 
+[11:02:26] [WARNING] [ADMIN_LOGIN_BLOCKED] E-posta doğrulanmamış: ferocan8622@gmail.com 
+[11:02:34] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[11:02:38] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":2761.19000000000005456968210637569427490234375,"memory_mb":4}
+[11:03:07] [WARNING] [ADMIN_LOGIN_BLOCKED] E-posta doğrulanmamış: ferocan8622@gmail.com 
+[11:03:25] [INFO] [ADMIN_LOGIN_SUCCESS] ferocan8622@gmail.com 
+[11:04:09] [INFO] [ADMIN_LOGIN_SUCCESS] ferocan8622@gmail.com 
+[11:04:09] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/login","status":200,"duration_ms":3764.09000000000014551915228366851806640625,"memory_mb":4}
+[11:27:11] [INFO] [ADMIN_REFRESH_SUCCESS] ferocan8622@gmail.com 
+[11:28:00] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/masterdata\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1299.640000000000100044417195022106170654296875,"memory_mb":2}
+[11:28:25] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[11:28:27] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1478.69000000000005456968210637569427490234375,"memory_mb":4}
+[11:46:01] [INFO] [LOGIN_SUCCESS] (company): ferhat.cngz0@gmail.com 
+[11:46:10] [INFO] [LOGOUT] Token revoked. 
+[12:06:49] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[12:06:51] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1787.299999999999954525264911353588104248046875,"memory_mb":4}
+[12:08:20] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":1050.319999999999936335370875895023345947265625,"memory_mb":2}
+[12:21:41] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1455.819999999999936335370875895023345947265625,"memory_mb":4}
+[12:21:51] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[12:21:53] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-06-08&endDate=2026-06-08","status":200,"duration_ms":1600.140000000000100044417195022106170654296875,"memory_mb":4}
+[12:27:09] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1167.8800000000001091393642127513885498046875,"memory_mb":4}
+[12:30:34] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/masterdata\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1119.5399999999999636202119290828704833984375,"memory_mb":2}
+[12:30:41] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1485.420000000000072759576141834259033203125,"memory_mb":4}
+[12:36:19] [ERROR] [LOGIN_FAILED] Şifre yanlış (company): ferhat.cngz0@gmail.com 
+[12:36:22] [INFO] [LOGIN_SUCCESS] (company): ferhat.cngz0@gmail.com 
+[12:36:25] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/dashboard\/summary-v2","status":200,"duration_ms":2494.42999999999983629095368087291717529296875,"memory_mb":2}
+[12:36:29] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":3704,"memory_mb":4}
+[12:36:34] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[12:36:40] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":4431.5600000000004001776687800884246826171875,"memory_mb":4}
+[12:36:43] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":2494.82000000000016370904631912708282470703125,"memory_mb":2}
+[12:36:43] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":2491.1999999999998181010596454143524169921875,"memory_mb":2}
+[12:36:55] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/create","status":201,"duration_ms":1540.84999999999990905052982270717620849609375,"memory_mb":20}
+[12:38:04] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":1973.589999999999918145476840436458587646484375,"memory_mb":2}
+[12:38:04] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":2135.739999999999781721271574497222900390625,"memory_mb":2}
+[12:58:29] [INFO] [REFRESH_SUCCESS] User: 154ebb58-8d9f-4430-9107-4b90b2bb890d 
+[12:58:31] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/dashboard\/summary-v2","status":200,"duration_ms":1197.2100000000000363797880709171295166015625,"memory_mb":2}
+[12:58:32] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[12:58:37] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":1434.430000000000063664629124104976654052734375,"memory_mb":2}
+[12:58:54] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/create","status":201,"duration_ms":2017.420000000000072759576141834259033203125,"memory_mb":20}
+[12:59:50] [INFO] [ADMIN_LOGIN_SUCCESS] ferocan8622@gmail.com 
+[12:59:50] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/login","status":200,"duration_ms":2018.2100000000000363797880709171295166015625,"memory_mb":4}
+[13:00:15] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1061.09999999999990905052982270717620849609375,"memory_mb":4}
+[13:00:18] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=pending&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1880.319999999999936335370875895023345947265625,"memory_mb":4}
+[13:00:37] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/status","status":200,"duration_ms":1447.5,"memory_mb":2}
+[13:00:40] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=pending&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1207.670000000000072759576141834259033203125,"memory_mb":4}
+[13:00:44] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/approve","status":200,"duration_ms":1193.140000000000100044417195022106170654296875,"memory_mb":2}
+[13:00:46] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=pending&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":2005.589999999999918145476840436458587646484375,"memory_mb":4}
+[13:00:57] [WARNING] [SLOW_REQUEST] {"method":"PUT","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/update?id=c7c11930-0c74-487f-9756-bde1ec13cb0a","status":200,"duration_ms":6541.3800000000001091393642127513885498046875,"memory_mb":2}
+[13:01:03] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":2431.80999999999994543031789362430572509765625,"memory_mb":4}
+[13:01:09] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/get?id=anadolu-isuzu-otobus-uretim-proje-stajyeri","status":200,"duration_ms":3711.510000000000218278728425502777099609375,"memory_mb":2}
+[13:01:17] [WARNING] [SLOW_REQUEST] {"method":"PUT","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/update?id=c7c11930-0c74-487f-9756-bde1ec13cb0a","status":200,"duration_ms":4342.5399999999999636202119290828704833984375,"memory_mb":2}
+[13:01:19] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/list","status":200,"duration_ms":1505.299999999999954525264911353588104248046875,"memory_mb":2}
+[13:01:22] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/me","status":200,"duration_ms":1752.890000000000100044417195022106170654296875,"memory_mb":6}
+[13:01:28] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/status","status":200,"duration_ms":2648.0399999999999636202119290828704833984375,"memory_mb":4}
+[13:01:29] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1223.3800000000001091393642127513885498046875,"memory_mb":4}
+[13:01:31] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=pending&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1183.1199999999998908606357872486114501953125,"memory_mb":4}
+[13:01:39] [WARNING] [SLOW_REQUEST] {"method":"PUT","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/update?id=c7c11930-0c74-487f-9756-bde1ec13cb0a","status":200,"duration_ms":2948,"memory_mb":2}
+[13:01:50] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=pending&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":5567.6300000000001091393642127513885498046875,"memory_mb":4}
+[13:01:55] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/list?source=platform&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1491.529999999999972715158946812152862548828125,"memory_mb":4}
+[13:02:13] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/admin-users\/list","status":200,"duration_ms":2289.5500000000001818989403545856475830078125,"memory_mb":2}
+[13:02:20] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/events\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":3823.6300000000001091393642127513885498046875,"memory_mb":4}
+[13:03:08] [WARNING] [SLOW_CAMPAIGN_LIST_TIMING] {"total_ms":1011.19000000000005456968210637569427490234375,"bootstrap_ms":15.8499999999999996447286321199499070644378662109375,"auth_ms":4.0800000000000000710542735760100185871124267578125,"db_ms":423.66000000000002501110429875552654266357421875,"query_ms":567.279999999999972715158946812152862548828125,"fetch_ms":0.200000000000000011102230246251565404236316680908203125,"map_ms":0.11999999999999999555910790149937383830547332763671875,"row_count":25,"memory_mb":4}
+[13:03:08] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/campaigns\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1014.76999999999998181010596454143524169921875,"memory_mb":4}
+[13:03:11] [WARNING] [SLOW_CAMPAIGN_LIST_TIMING] {"total_ms":1640.450000000000045474735088646411895751953125,"bootstrap_ms":12.4399999999999995026200849679298698902130126953125,"auth_ms":3.2400000000000002131628207280300557613372802734375,"db_ms":553.76999999999998181010596454143524169921875,"query_ms":1070.7100000000000363797880709171295166015625,"fetch_ms":0.1700000000000000122124532708767219446599483489990234375,"map_ms":0.13000000000000000444089209850062616169452667236328125,"row_count":25,"memory_mb":4}
+[13:03:11] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/campaigns\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1643.76999999999998181010596454143524169921875,"memory_mb":4}
+[13:03:17] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/students\/list?source=platform&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1368.049999999999954525264911353588104248046875,"memory_mb":4}
+[13:03:22] [WARNING] [SLOW_CAMPAIGN_LIST_TIMING] {"total_ms":1195.529999999999972715158946812152862548828125,"bootstrap_ms":16.620000000000000994759830064140260219573974609375,"auth_ms":2.899999999999999911182158029987476766109466552734375,"db_ms":618.98000000000001818989403545856475830078125,"query_ms":556.490000000000009094947017729282379150390625,"fetch_ms":0.440000000000000002220446049250313080847263336181640625,"map_ms":0.11000000000000000055511151231257827021181583404541015625,"row_count":25,"memory_mb":4}
+[13:03:22] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/campaigns\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1200.05999999999994543031789362430572509765625,"memory_mb":4}
+[13:03:46] [WARNING] [SLOW_REQUEST] {"method":"PUT","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/update?id=c7c11930-0c74-487f-9756-bde1ec13cb0a","status":200,"duration_ms":1195.079999999999927240423858165740966796875,"memory_mb":2}
+[13:03:52] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":2671.7100000000000363797880709171295166015625,"memory_mb":4}
+[13:04:00] [WARNING] [SLOW_REQUEST] {"method":"PUT","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/update?id=c7c11930-0c74-487f-9756-bde1ec13cb0a","status":200,"duration_ms":1186.990000000000009094947017729282379150390625,"memory_mb":2}
+[13:04:35] [WARNING] [SLOW_REQUEST] {"method":"PUT","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/roles\/update?id=c7c11930-0c74-487f-9756-bde1ec13cb0a","status":200,"duration_ms":1007.3799999999999954525264911353588104248046875,"memory_mb":2}
+[13:05:55] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/jobs\/list?view=all&limit=25&offset=0&sort=created_at&dir=DESC","status":200,"duration_ms":1963.279999999999972715158946812152862548828125,"memory_mb":4}
+[13:05:55] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/campaigns\/list?limit=25&offset=0&sort=created_at&dir=DESC","status":403,"duration_ms":1429,"memory_mb":4}
+[13:19:13] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[13:19:13] [INFO] [ADMIN_REFRESH_SUCCESS] ferocan8622@gmail.com 
+[13:19:14] [WARNING] [ADMIN_REFRESH] Geçersiz veya süresi dolmuş refresh token. 
+[13:19:14] [WARNING] [ADMIN_REFRESH] Geçersiz veya süresi dolmuş refresh token. 
+[13:26:34] [WARNING] [ADMIN_LOGIN_FAILED] Yanlış şifre: ferhat.cngz0@gmail.com 
+[13:26:44] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[13:26:46] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1789.490000000000009094947017729282379150390625,"memory_mb":4}
+[13:26:54] [WARNING] [ADMIN_LOGIN_FAILED] Yanlış şifre: ferocan8622@gmail.com 
+[13:26:59] [INFO] [ADMIN_LOGIN_SUCCESS] ferocan8622@gmail.com 
+[13:29:22] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/me","status":200,"duration_ms":1615.220000000000027284841053187847137451171875,"memory_mb":2}
+[13:33:14] [INFO] [ADMIN_LOGIN_SUCCESS] ferhat.cngz0@gmail.com 
+[13:33:14] [WARNING] [SLOW_REQUEST] {"method":"POST","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/auth\/login","status":200,"duration_ms":1029.420000000000072759576141834259033203125,"memory_mb":4}
+[13:33:16] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-10&endDate=2026-06-08","status":200,"duration_ms":1486.59999999999990905052982270717620849609375,"memory_mb":4}
+[13:43:11] [INFO] [ADMIN_REFRESH_SUCCESS] ferocan8622@gmail.com 
+[16:07:53] [INFO] [REFRESH_SUCCESS] User: 154ebb58-8d9f-4430-9107-4b90b2bb890d 
+[16:08:29] [INFO] [LOGOUT] Token revoked. 
+[16:08:36] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[16:09:16] [INFO] [LOGIN_SUCCESS] (company): ferhat.cngz0@gmail.com 
+[16:27:38] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[22:24:37] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[22:51:59] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 

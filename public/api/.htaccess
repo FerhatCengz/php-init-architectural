@@ -1,0 +1,16 @@
+# public/api/.htaccess
+
+RewriteEngine On
+
+# JSON Header ve CORS için gerekli env variable'lar
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+
+# 1. Dosya uzantısını gizle (Optional)
+# /api/jobs/list -> /api/jobs/list.php
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# 2. Eğer dosya yoksa 404
+# (Index.php routing iptal edildiği için)
+ErrorDocument 404 "Endpoint Not Found"

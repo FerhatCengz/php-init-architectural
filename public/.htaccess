@@ -1,0 +1,10 @@
+# PHP yükleme limitleri — büyük Excel/CSV dosyaları için (kampanya file kaynağı)
+# Mimar Notu: Kampanya file kaynağında 400K+ satırlık CSV/xlsx yüklenebilir.
+#             Varsayılan PHP limitleri (2MB upload, 8MB post) bu senaryoyu engeller.
+#             XAMPP ortamında php_value direktifleri .htaccess üzerinden çalışır.
+
+php_value upload_max_filesize 200M
+php_value post_max_size 210M
+php_value memory_limit 512M
+php_value max_execution_time 300
+php_value max_input_time 300

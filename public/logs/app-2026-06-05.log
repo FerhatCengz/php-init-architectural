@@ -1,0 +1,12 @@
+[14:44:55] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:01:40] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:21:19] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:32:43] [ERROR] Sistem Hatası: Veritabanı bağlantı hatası oluştu. {"trace":"#0 \/Applications\/XAMPP\/xamppfiles\/htdocs\/YOUTHLEARN_ats\/public\/db\/DbConnection.php(56): DbConnection->__construct()\n#1 \/Applications\/XAMPP\/xamppfiles\/htdocs\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats.php(431): DbConnection::getInstance()\n#2 {main}","file":"\/Applications\/XAMPP\/xamppfiles\/htdocs\/YOUTHLEARN_ats\/public\/db\/DbConnection.php","line":45}
+[15:38:12] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:38:13] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-07&endDate=2026-06-05","status":200,"duration_ms":1173.329999999999927240423858165740966796875,"memory_mb":4}
+[15:45:44] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-06-05&endDate=2026-06-05","status":200,"duration_ms":1092.7899999999999636202119290828704833984375,"memory_mb":4}
+[15:49:56] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-07&endDate=2026-06-05","status":200,"duration_ms":1435.829999999999927240423858165740966796875,"memory_mb":4}
+[15:54:35] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
+[15:54:36] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-07&endDate=2026-06-05","status":200,"duration_ms":1026,"memory_mb":4}
+[16:09:14] [WARNING] [SLOW_REQUEST] {"method":"GET","uri":"\/YOUTHLEARN_ats\/public\/api\/admin\/dashboard\/stats?startDate=2026-05-07&endDate=2026-06-05","status":200,"duration_ms":1233.5,"memory_mb":4}
+[16:15:17] [INFO] [ADMIN_REFRESH_SUCCESS] ferhat.cngz0@gmail.com 
